@@ -1,6 +1,9 @@
 # RaptScore
 This repository contains the code for "RaptScore: a large language model-based algorithm for versatile aptamer evaluation.", including implementation of  [DNABERT](https://github.com/jerryji1993/DNABERT) as a submodule. Additionally, some other parts of the code also utilize and modify the implementation of DNABERT.
 
+## Project Context
+- Research plan and working guide: [docs/RaptScore_研究計画書_暫定.md](docs/RaptScore_研究計画書_暫定.md)
+
 ## Setup
 
 ### Prerequisites
