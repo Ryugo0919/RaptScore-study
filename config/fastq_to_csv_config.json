@@ -97,27 +97,27 @@
         {
           "round_id": 1,
           "round_name": "Round2",
-          "file_path": "/pathto/xxx.fastq"
+          "file_path": "data/fastq/DRR618526.fastq"
         },
         {
           "round_id": 2,
           "round_name": "Round3",
-          "file_path": "/pathto/xxx.fastq"
+          "file_path": "data/fastq/DRR618527.fastq"
         },
         {
           "round_id": 3,
           "round_name": "Round4",
-          "file_path": "/pathto/xxx.fastq"
+          "file_path": "data/fastq/DRR618528.fastq"
         },
         {
           "round_id": 4,
           "round_name": "Round5",
-          "file_path": "/pathto/xxx.fastq"
+          "file_path": "data/fastq/DRR618529.fastq"
         },
         {
           "round_id": 5,
           "round_name": "Round6",
-          "file_path": "/pathto/xxx.fastq"
+          "file_path": "data/fastq/DRR618530.fastq"
         }
       ],
       "analysis_output_path": "data/DatasetC/"

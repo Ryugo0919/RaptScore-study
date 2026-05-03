@@ -20,6 +20,7 @@ def process_data(data_name, config):
 
     settings = config[data_name]
     r_num_array = settings["r_num_array"]
+    numeric_rounds = [r for r in r_num_array if r != "ALL"]
     csv_path = settings["csv_path"]
     duplication_array = settings["duplication_array"]
     randomonly_array = settings["randomonly_array"]
@@ -58,7 +59,7 @@ def process_data(data_name, config):
                                 # Create condition for all rounds (union: any round with >= eqorlarger)
                                 all_round_conditions = [
                                     f"Round{rnd}_Count >= {eqorlarger}"
-                                    for rnd in r_num_array
+                                    for rnd in numeric_rounds
                                 ]
                                 conditions_str = " | ".join(
                                     [f"({cond})" for cond in all_round_conditions]
@@ -66,7 +67,7 @@ def process_data(data_name, config):
 
                                 # Include all round columns
                                 column_names = "sequence," + ",".join(
-                                    [f"Round{rnd}_Count" for rnd in r_num_array]
+                                    [f"Round{rnd}_Count" for rnd in numeric_rounds]
                                 )
 
                                 query_data_for_pretrain_function(
